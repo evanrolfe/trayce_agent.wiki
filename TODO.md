@@ -1,21 +1,21 @@
-August:
+**August:**
 - run loadtest in CI
 - fix Go HTTP2 loadtest
 - get source+dest addresses working
 - package for rpm
 - build pipeline for GUI
 
-September:
+**September:**
 - DB migrations
 - save flows to DB
 - read flows from DB
 - DB models + repos
 - improve tests
 
-October:
+**October:**
 - network topology
 
-November
+**November & December:**
 - handle GRPC
 - handle PostgreSQL
 - handle MySQL
