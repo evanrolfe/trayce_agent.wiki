@@ -20,3 +20,4 @@
 - handle PostgreSQL
 - handle MySQL
 - handle WS
+- handle Redis
