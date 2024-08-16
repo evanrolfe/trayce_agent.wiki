@@ -1,6 +1,7 @@
 **August:**
-- run loadtest in CI
-- fix Go HTTP2 loadtest
+- ~~run loadtest in CI~~
+- ~~fix Go HTTP2 loadtest~~
+- fix curl response handling
 - get source+dest addresses working
 - package for rpm
 - build pipeline for GUI
