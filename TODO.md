@@ -1,7 +1,9 @@
 **August:**
 - ~~run loadtest in CI~~
 - ~~fix Go HTTP2 loadtest~~
-- fix curl response handling
+- capture short-lived-requests
+- refactor ebpf code
+- fix large HTTP response handling
 - get source+dest addresses working
 - package for rpm
 - build pipeline for GUI
