@@ -1,8 +1,8 @@
 **August:**
 - ~~run loadtest in CI~~
 - ~~fix Go HTTP2 loadtest~~
-- capture short-lived-requests
-- refactor ebpf code
+- ~~capture short-lived-requests~~
+- ~~refactor ebpf code~~
 - fix large HTTP response handling
 - get source+dest addresses working
 - package for rpm
