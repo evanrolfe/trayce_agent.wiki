@@ -6,6 +6,7 @@
 - fix large HTTP response handling
 - get source+dest addresses working
 - package for rpm
+- create a release on github in agent pipeline
 - build pipeline for GUI
 
 **September:**
