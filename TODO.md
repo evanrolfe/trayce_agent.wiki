@@ -18,6 +18,7 @@
 
 **October:**
 - network topology
+- filtering
 
 **November & December:**
 - handle GRPC
