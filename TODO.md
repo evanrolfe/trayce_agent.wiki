@@ -3,7 +3,7 @@
 - ~~fix Go HTTP2 loadtest~~
 - ~~capture short-lived-requests~~
 - ~~refactor ebpf code~~
-- fix large HTTP response handling
+- ~~fix large HTTP response handling~~
 - get source+dest addresses working
 - package for rpm
 - create a release on github in agent pipeline
