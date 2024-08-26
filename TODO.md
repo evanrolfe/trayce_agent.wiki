@@ -10,6 +10,7 @@
 - build pipeline for GUI
 
 **September:**
+- grpc versioning
 - DB migrations
 - save flows to DB
 - read flows from DB
