@@ -5,17 +5,17 @@
 - ~~refactor ebpf code~~
 - ~~fix large HTTP response handling~~
 - get source+dest addresses working
-- package for rpm
 - create a release on github in agent pipeline
 - build pipeline for GUI
+- package for rpm
 
 **September:**
-- grpc versioning
+- GRPC versioning
 - DB migrations
-- save flows to DB
-- read flows from DB
 - DB models + repos
 - improve tests
+- save flows to DB
+- read flows from DB
 
 **October:**
 - network topology
