@@ -1,18 +1,15 @@
-**August:**
-- ~~run loadtest in CI~~
-- ~~fix Go HTTP2 loadtest~~
-- ~~capture short-lived-requests~~
-- ~~refactor ebpf code~~
-- ~~fix large HTTP response handling~~
+**1 week sep:**
 - get source+dest addresses working
 - create a release on github in agent pipeline
 - build pipeline for GUI
 - package for rpm
 
-**September:**
+**2nd week sep:**
 - GRPC versioning
 - DB migrations
 - DB models + repos
+
+**3rd week sep**
 - improve tests
 - save flows to DB
 - read flows from DB
