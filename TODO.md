@@ -27,3 +27,10 @@
 - handle MySQL
 - handle WS
 - handle Redis
+
+**Q1 2025**
+- paid version
+
+**Q2 2025**
+- HTTP editor
+- GRPC editor
