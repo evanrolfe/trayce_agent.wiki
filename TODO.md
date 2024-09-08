@@ -1,22 +1,17 @@
-**1 week sep:**
-- get source+dest addresses working
-- create a release on github in agent pipeline
-- build pipeline for GUI
-- package for rpm
-
 **2nd week sep:**
+- ~~DB migrations~~
 - GRPC versioning
-- DB migrations
 - DB models + repos
 
-**3rd week sep**
+**1st week October**
 - improve tests
 - save flows to DB
 - read flows from DB
 
-**October:**
+**October & November:**
 - network topology
 - filtering
+- build pipeline for GUI
 
 **November & December:**
 - handle GRPC
