@@ -1,6 +1,6 @@
 **2nd week sep:**
 - ~~DB migrations~~
-- GRPC versioning
+- ~~GRPC versioning~~
 - DB models + repos
 
 **1st week October**
