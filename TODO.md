@@ -1,10 +1,11 @@
 **2nd week sep:**
 - ~~DB migrations~~
 - ~~GRPC versioning~~
+- run migrations on app start
 - DB models + repos
 
 **1st week October**
-- improve tests
+- open/close files
 - save flows to DB
 - read flows from DB
 
