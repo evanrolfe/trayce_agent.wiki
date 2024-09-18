@@ -1,10 +1,10 @@
-**2nd week sep:**
+**1st Week Oct:**
 - ~~DB migrations~~
 - ~~GRPC versioning~~
 - run migrations on app start
 - DB models + repos
 
-**1st week October**
+**2nd Week Oct**
 - open/close files
 - save flows to DB
 - read flows from DB
