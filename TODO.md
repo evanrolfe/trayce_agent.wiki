@@ -1,7 +1,7 @@
 **Monday**
 - ~~DB migrations~~
 - ~~GRPC versioning~~
-- run migrations on app start
+- ~~run migrations on app start~~
 - DB models + repos
 
 **Tuesday**
