@@ -1,21 +1,18 @@
-**1st Week Oct:**
+**Monday**
 - ~~DB migrations~~
 - ~~GRPC versioning~~
 - run migrations on app start
 - DB models + repos
 
-**2nd Week Oct**
+**Tuesday**
 - open/close files
 - save flows to DB
 - read flows from DB
 
-**October & November:**
-- network topology
-- filtering
-- build pipeline for GUI
+**Wednesday**
+- GRPC
 
 **November & December:**
-- handle GRPC
 - handle PostgreSQL
 - handle MySQL
 - handle WS
@@ -25,5 +22,8 @@
 - paid version
 
 **Q2 2025**
+- network topology
+- filtering
+- build pipeline for GUI
 - HTTP editor
 - GRPC editor
