@@ -2,7 +2,7 @@
 - ~~DB migrations~~
 - ~~GRPC versioning~~
 - ~~run migrations on app start~~
-- DB models + repos
+- ~~DB models + repos~~
 
 **Tuesday**
 - open/close files
