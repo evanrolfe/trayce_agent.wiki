@@ -1,25 +1,22 @@
-**November**
-- finish new request/response grpc format
-- allow intercepting of GRPC
-- open/close files
-- save flows to DB
-- read flows from DB
-
 **December:**
-- build pipeline for GUI
 - handle PostgreSQL
 - handle MySQL
 
 **January**
-- handle WS
-- handle Redis
-- search
-
-**Q1 2025**
 - paid version
 
+**Q1 2025**
+- search
+
 **Q2 2025**
+- handle WS
+- handle Redis
+- build pipeline for GUI
 - filtering
+
+**Q3 2025**
 - network topology
 - HTTP editor
+
+**Q4 2025**
 - GRPC editor
